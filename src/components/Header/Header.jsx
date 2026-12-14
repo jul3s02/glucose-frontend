@@ -4,11 +4,8 @@ export default function Header () {
 
     return (
         <header>
-            <h2 className={styles.logo}>The Kai-Monitor</h2>
-            <nav className={styles.linkBox}>
-                <NavLink className={styles.link} to="/">Startsida</NavLink>
-                <NavLink className={styles.link} to="/om">Om sidan</NavLink>
-            </nav>
+            <h1 className={styles.logo}>The Kai-Monitor</h1>
+
         </header>
     )
 }
