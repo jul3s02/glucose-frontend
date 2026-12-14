@@ -1,0 +1,17 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1rem;
+    min-width: 90dvw;
+}
+
+.logo {
+    width: fit-content;
+    font-size: var(--text-2xl);
+}
+
+.linkBox {
+    display: flex;
+    gap: 1rem;
+}

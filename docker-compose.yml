@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+#byt 8080 mot en öppen port och ändra 80 beroende på hosttyp ngnix kör 80 node kör något annat osv

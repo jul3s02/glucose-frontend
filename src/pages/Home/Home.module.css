@@ -1,0 +1,15 @@
+
+
+.textContainer {
+    margin: 0.5rem;
+}
+
+.welcome {
+    font-size: var(--text-hero);
+}
+
+.text {
+    font-size: var(--text-lg);
+    color: var(--text-secondary);
+}
+
