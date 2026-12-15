@@ -17,7 +17,7 @@ const TIMERANGES = [
 
 export default function Graph( { count = 24}) {
     const { history } = useContext(ApiContext)
-    const [selectedRange, setSelectedRange] = useState(TIMERANGES[5])
+    const [selectedRange, setSelectedRange] = useState(TIMERANGES[1])
     const isMultiDay = selectedRange.mills > DAY;
 
     const latestMills = 

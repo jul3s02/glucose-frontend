@@ -6,12 +6,12 @@ import "./layout.css"
 function Layout() {
 
   const [history, setHistory] = useState([]);
-  const [latest, setLatest] = useState(null);
+  //const [latest, setLatest] = useState(null);
 
   useEffect(() => {
     async function getData() {
       try {
-        const res = await fetch("http://192.168.1.241:5000/api/glucose", {
+        const res = await fetch("https://glucose-api.elliotlarsson.com/api/glucose", {
           cache: "no-store",
         });
         if (!res.ok) throw new Error(`Api error ${res.status}`);
