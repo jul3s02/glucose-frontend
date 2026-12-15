@@ -30,8 +30,8 @@ export default function Graph( { count = 24}) {
             return data.map((item) => ({
                 ...item,
                 isAverage: false,
-                startTime: item.time,
-                endTime: item.time,
+                startTime: item.time.slice(0,5),
+                endTime: item.time.slice(0,5),
             }));
         }
 
@@ -52,8 +52,8 @@ export default function Graph( { count = 24}) {
                 ...midItem,
                 mean: avgMean,
                 isAverage: slice.length > 1,
-                startTime: firstItem.time,
-                endTime: lastItem.time,
+                startTime: firstItem.time.slice(0,5),
+                endTime: lastItem.time.slice(0,5),
             });
         }
         return results;
@@ -182,11 +182,11 @@ export default function Graph( { count = 24}) {
 
 
 
-                <div style={{ width: "100%", height:300 }}>
+                <div style={{ width: "100%", height:350 }}>
                     <ResponsiveContainer width="100%" height="100%">
                         <LineChart
                             data={chartData}
-                            margin={{ top: 30, right: 20, left: 0, bottom: 10 }}
+                            margin={{ top: 50, right: 20, left: 0, bottom: 10 }}
                         >
                             <CartesianGrid vertical={false} strokeDasharray="3 3" />
                             <XAxis dataKey="xKey" interval={0} tick={renderCustomTick} />
@@ -208,6 +208,7 @@ export default function Graph( { count = 24}) {
                                 />    
                                 ))}
                             <Tooltip
+                                position={{ y: 0 }}
                                 contentStyle={{ backgroundColor: "#fff", borderRadius: "8px", border: "1px solid #ccc" }}
                                 labelStyle={{ color: "#333", fontWeight: "bold", marginBottom: "4px" }}
                                 labelFormatter={(_, payload) => {
