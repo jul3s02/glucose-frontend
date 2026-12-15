@@ -8,15 +8,16 @@ function Home() {
 
     return (
     <>
-      {/* <section>
-        <Graph count={10} />
-      </section> */}
-      
       <section>
         <h2>Senaste värde</h2>
         <List count={1}/>
       </section>
     
+      <section>
+        <Graph />
+      </section>
+      
+
 
       <section>
         <h2>Historik</h2>
